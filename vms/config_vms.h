@@ -29,7 +29,15 @@
 #define HAVE_SNPRINTF 1
 #define HAVE_VSNPRINTF 1
 #define HAVE_LIBPTHREAD 1
+#define HAVE_ICONV 1
+#define HAVE_NL_LANGINFO 1
+#define HAVE_LANGINFO_H 1
+#define HAVE_LANGINFO_CODESET 1
 #endif
+/* Empty, as in FreeTDS's VMS config.h: iconv() input is not const */
+#define ICONV_CONST
+#define ASCII_ENCODING "auto-search"
+#define UNICODE_ENCODING "auto-search"
 /* In VSI C, and IA64 VSI C++, sizeof(long) is 4. However, in
  * VSI Clang and VSI C++ for X86, sizeof(long) is 8.
  * It's on the TODO list to make UnixODBC agnostic to sizeof(long)
